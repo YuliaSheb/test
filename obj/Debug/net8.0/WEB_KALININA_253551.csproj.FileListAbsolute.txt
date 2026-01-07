@@ -1,0 +1,71 @@
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\appsettings.Development.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\appsettings.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.staticwebassets.runtime.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.staticwebassets.endpoints.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.exe
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.deps.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.runtimeconfig.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.dll
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.pdb
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.GeneratedMSBuildEditorConfig.editorconfig
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.AssemblyInfoInputs.cache
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.AssemblyInfo.cs
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.csproj.CoreCompileInputs.cache
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.MvcApplicationPartsAssemblyInfo.cache
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.RazorAssemblyInfo.cache
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.RazorAssemblyInfo.cs
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\bundle\WEB_KALININA_253551.styles.css
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\projectbundle\WEB_KALININA_253551.bundle.scp.css
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.build.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.development.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets\msbuild.WEB_KALININA_253551.Microsoft.AspNetCore.StaticWebAssets.props
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets\msbuild.WEB_KALININA_253551.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets\msbuild.build.WEB_KALININA_253551.props
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WEB_KALININA_253551.props
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WEB_KALININA_253551.props
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.pack.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.dll
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\refint\WEB_KALININA_253551.dll
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.pdb
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.genruntimeconfig.cache
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\ref\WEB_KALININA_253551.dll
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\libman.json
+D:\дистанционное обучение\4 курс 1 сем\Современные платформы прикладной разработки\КР1\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutInitial.cshtml.rz.scp.css
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\appsettings.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\libman.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.staticwebassets.runtime.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.staticwebassets.endpoints.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.exe
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.deps.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.runtimeconfig.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.dll
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\bin\Debug\net8.0\WEB_KALININA_253551.pdb
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.AssemblyInfoInputs.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.AssemblyInfo.cs
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.csproj.CoreCompileInputs.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.RazorAssemblyInfo.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.RazorAssemblyInfo.cs
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.sourcelink.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\Views\Shared\_LayoutInitial.cshtml.rz.scp.css
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\bundle\WEB_KALININA_253551.styles.css
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\scopedcss\projectbundle\WEB_KALININA_253551.bundle.scp.css
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.dll
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\refint\WEB_KALININA_253551.dll
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.pdb
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\WEB_KALININA_253551.genruntimeconfig.cache
+C:\Users\Юля\Downloads\WEB_KALININA_253551.UI\WEB_KALININA_253551.UI\WEB_KALININA_253551\obj\Debug\net8.0\ref\WEB_KALININA_253551.dll
